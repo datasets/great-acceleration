@@ -18,9 +18,9 @@ Units vary by indicator: never sum the `value` column across indicators. The dom
 
 Authors: Will Steffen, Wendy Broadgate, Lisa Deutsch, Owen Gaffney and Cornelia Ludwig. [Study, The Anthropocene Review (2015)](https://doi.org/10.1177/2053019614564785). The workbook identifies itself as “The Great Acceleration data (October 2014)” and names IGBP and Stockholm Resilience Centre as compilers.
 
-The original [IGBP source page](http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html) and workbook endpoint could not supply a usable download on retrieval. The author workbook was recovered unchanged from the [existing DataHub historical package](https://datahub.io/climate-and-environment/great-acceleration), whose raw file is identified in `archive/manifest.json`. That earlier publication remains available.
+igbp.net has lapsed. The workbook is byte-identical (same SHA-256) to IGBP's original download as archived by the Wayback Machine on 5 Oct 2025: http://web.archive.org/web/20251005191320/http://www.igbp.net/download/18.950c2fa1495db7081ebc7/1421334707878/IGBPGreatAccelerationdatacollection.xlsx
 
-**No licence is stated in the workbook.** The earlier DataHub package displays CC BY 4.0, but that grant is not stated in the archived workbook and has not been independently verified here. The archive provenance records this limit, the actual retrieval URL and SHA-256. Reusers should assess applicable rights and cite the compilers and paper. This package records source terms rather than claiming an open licence.
+**No licence is stated in the workbook.** IGBP's website terms (archived: http://web.archive.org/web/2020/http://www.igbp.net/news/news/news/useofandaccesstocontentonthiswebsite.5.950c2fa1495db7081e1b53b.html) allow use of material it produced in-house with credit; the workbook compiles third-party series (HYDE, CSIRO and others), whose own terms apply. The earlier DataHub package displays CC BY 4.0, but that grant is not stated in the archived workbook and has not been independently verified here. The archive provenance records this limit, the actual retrieval URL and SHA-256. Reusers should assess applicable rights and cite the compilers and paper. This package records source terms rather than claiming an open licence.
 
 ## Reproduce and upkeep
 

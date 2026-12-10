@@ -6,7 +6,7 @@ import {readFileSync} from 'node:fs';
 const checker=process.argv[2];
 if(!checker)throw new Error('Usage: node scripts/check.mjs /path/to/dataset-check.mjs [--prepublish]');
 const pkg=JSON.parse(readFileSync('datapackage.json','utf8'));
-if(pkg.name!=='great-acceleration'||pkg.licenses.length!==1||pkg.licenses[0].name!=='No licence stated'||pkg.licenses[0].path!=='http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html')throw new Error('Source-terms exception metadata changed; review policy again');
+if(pkg.name!=='great-acceleration'||pkg.licenses.length!==1||pkg.licenses[0].name!=='No licence stated'||pkg.licenses[0].path!=='http://web.archive.org/web/2020/http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html')throw new Error('Source-terms exception metadata changed; review policy again');
 const run=spawnSync(process.execPath,[checker,'.','--new','--json',...process.argv.slice(3)],{encoding:'utf8'});
 if(run.stderr)process.stderr.write(run.stderr);
 if(run.error)throw run.error;

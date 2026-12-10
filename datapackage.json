@@ -9,7 +9,7 @@
     },
     {
       "name": "IGBP Great Acceleration data collection",
-      "path": "http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html",
+      "path": "http://web.archive.org/web/2020/http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html",
       "title": "International Geosphere-Biosphere Programme (IGBP) — Great Acceleration data (October 2014)"
     }
   ],
@@ -35,11 +35,11 @@
       "role": "author"
     }
   ],
-  "description": "The October 2014 IGBP/Stockholm Resilience Centre Great Acceleration workbook: 24 social and Earth-system indicators, with original regional splits, model estimates and projection points preserved.",
+  "description": "24 social and Earth-system indicators, 1750–2010, showing how human activity and its effects on the planet took off after 1950. From the 2014 IGBP compilation behind Steffen et al. (2015).",
   "licenses": [
     {
       "name": "No licence stated",
-      "path": "http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html",
+      "path": "http://web.archive.org/web/2020/http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html",
       "title": "No licence statement in the author workbook; prior DataHub CC-BY-4.0 claim not adopted"
     }
   ],
