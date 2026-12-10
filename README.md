@@ -20,10 +20,10 @@ Authors: Will Steffen, Wendy Broadgate, Lisa Deutsch, Owen Gaffney and Cornelia 
 
 The original [IGBP source page](http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html) and workbook endpoint could not supply a usable download on retrieval. The author workbook was recovered unchanged from the [existing DataHub historical package](https://datahub.io/climate-and-environment/great-acceleration), whose raw file is identified in `archive/manifest.json`. That earlier publication remains available.
 
-**No licence is stated in the workbook.** We do not adopt the earlier DataHub package's unsupported CC BY 4.0 attribution. The archive provenance records this limit, the actual retrieval URL and SHA-256. Reusers should assess applicable rights and cite the compilers and paper. This package records source terms rather than claiming an open licence.
+**No licence is stated in the workbook.** The earlier DataHub package displays CC BY 4.0, but that grant is not stated in the archived workbook and has not been independently verified here. The archive provenance records this limit, the actual retrieval URL and SHA-256. Reusers should assess applicable rights and cite the compilers and paper. This package records source terms rather than claiming an open licence.
 
 ## Reproduce and upkeep
 
 This is a **frozen snapshot**, retrieved 10 December 2026 from the October 2014 compilation. No scheduled refresh runs. Install `python3 -m pip install -r requirements.txt`, then run `node scripts/build.mjs` offline. The build verifies the archived workbook hash, all 24 sheets, typed cells, unique keys, fixed per-series coverage and sentinel values, including retained zeros and fractional years.
 
-Run `node scripts/validate-datapackage.mjs .` and `node scripts/check.mjs scripts/dataset-check.mjs --name great-acceleration`. The latter retains and narrowly acknowledges only the exact recorded-terms licence finding; every other gate failure remains fatal. Any future edition needs a new source and terms review, independent fact check and a data gate before publication; do not silently backfill modern values into this edition.
+Run `node scripts/validate-datapackage.mjs .` and `node scripts/check.mjs scripts/dataset-check.mjs --name great-acceleration`. Any future edition needs a new source and terms review, independent fact check and a data gate before publication; do not silently backfill modern values into this edition.
