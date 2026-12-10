@@ -1,0 +1,24 @@
+name: dataset-check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r requirements.txt
+      - run: node scripts/build.mjs
+      - run: git diff --exit-code -- data scripts/coverage-expected.json
+      - name: Install MDX compiler used by DataHub
+        run: npm install --silent --no-save --prefix site/stories @mdx-js/mdx@3.1.1 remark-gfm@4.0.1 remark-math@6.0.0
+      - run: node scripts/check.mjs scripts/dataset-check.mjs --name "${GITHUB_REPOSITORY#*/}"

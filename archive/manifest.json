@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-10",
+  "edition": "October 2014",
+  "files": [
+    {
+      "path": "great-acceleration-data.xlsx",
+      "url": "https://datahub.io/climate-and-environment/great-acceleration/_r/-/great-acceleration-data.xlsx",
+      "sha256": "fd1628676b251a140c7855d2b9b66ecc0a12e6eea55dea4adadc1d6d4fb7b8d5",
+      "bytes": 373405
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "sheet": "1 Population",
+    "id": "population",
+    "name": "Population",
+    "unit": "billion",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "2 Real GDP",
+    "id": "real-gdp",
+    "name": "Real GDP",
+    "unit": "trillion USD (2005)",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "3 FDI",
+    "id": "fdi",
+    "name": "Foreign Direct Investment",
+    "unit": "trillion USD (current)",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "4 Urban population",
+    "id": "urban-population",
+    "name": "Urban Population",
+    "unit": "billion",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "5 Primary energy use",
+    "id": "primary-energy",
+    "name": "Primary Energy Use",
+    "unit": "exajoule (EJ)",
+    "columns": [
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "6 Fertilizer consumption",
+    "id": "fertilizer",
+    "name": "Fertilizer Consumption",
+    "unit": "million tonnes",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "7 Large dams",
+    "id": "large-dams",
+    "name": "Large Dams",
+    "unit": "thousand dams (cumulative)",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "8 Water use",
+    "id": "water-use",
+    "name": "Water Use",
+    "unit": "thousand km\u00b3",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "9 Paper production",
+    "id": "paper-production",
+    "name": "Paper Production",
+    "unit": "million tonnes",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "10 Transportation",
+    "id": "transportation",
+    "name": "Transportation (Motor Vehicles)",
+    "unit": "million vehicles",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "11 Telecommunications",
+    "id": "telecommunications",
+    "name": "Telecommunications",
+    "unit": "billion subscriptions (landlines + mobile)",
+    "columns": [
+      "oecd",
+      "brics",
+      "rest",
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "12 International Tourism",
+    "id": "international-tourism",
+    "name": "International Tourism",
+    "unit": "million arrivals",
+    "columns": [
+      "world"
+    ],
+    "domain": "socioeconomic"
+  },
+  {
+    "sheet": "1 CarbonDioxide",
+    "id": "co2",
+    "name": "Carbon Dioxide",
+    "unit": "ppm",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "2 NitrousOxide",
+    "id": "n2o",
+    "name": "Nitrous Oxide",
+    "unit": "ppb",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "3 Methane",
+    "id": "ch4",
+    "name": "Methane",
+    "unit": "ppb",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "4 Ozone",
+    "id": "ozone",
+    "name": "Stratospheric Ozone",
+    "unit": "% loss",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "5 Temperature",
+    "id": "temperature",
+    "name": "Surface Temperature Anomaly",
+    "unit": "\u00b0C (relative to 1961-1990)",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "6 OceanAcidification",
+    "id": "ocean-acidification",
+    "name": "Ocean Acidification",
+    "unit": "nmol/kg (H+ concentration)",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "7 Marine fish",
+    "id": "marine-fish",
+    "name": "Marine Fish Capture",
+    "unit": "million tonnes",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "8 ShrimpAqu",
+    "id": "shrimp-aquaculture",
+    "name": "Shrimp Aquaculture",
+    "unit": "million tonnes",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "9 Nitrogen",
+    "id": "nitrogen",
+    "name": "Nitrogen to Coastal Zone",
+    "unit": "million tonnes/year",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "10 TropicalForest",
+    "id": "tropical-forest",
+    "name": "Tropical Forest Loss",
+    "unit": "%",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "11 DomLand",
+    "id": "domesticated-land",
+    "name": "Domesticated Land",
+    "unit": "% of total land area",
+    "domain": "earth-system"
+  },
+  {
+    "sheet": "12 Terrestrial biosph degradati",
+    "id": "terrestrial-biosphere",
+    "name": "Terrestrial Biosphere Degradation",
+    "unit": "% decrease in mean species abundance",
+    "domain": "earth-system"
+  }
+]

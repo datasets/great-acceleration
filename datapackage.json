@@ -1,0 +1,281 @@
+{
+  "name": "great-acceleration",
+  "title": "The Great Acceleration: Trajectory of the Anthropocene",
+  "sources": [
+    {
+      "name": "Steffen et al. 2015",
+      "path": "https://journals.sagepub.com/doi/full/10.1177/2053019614564785",
+      "title": "The Trajectory of the Anthropocene: The Great Acceleration, The Anthropocene Review, 2015"
+    },
+    {
+      "name": "IGBP Great Acceleration data collection",
+      "path": "http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html",
+      "title": "International Geosphere-Biosphere Programme (IGBP) — Great Acceleration data (October 2014)"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Will Steffen",
+      "role": "author"
+    },
+    {
+      "title": "Wendy Broadgate",
+      "role": "author"
+    },
+    {
+      "title": "Lisa Deutsch",
+      "role": "author"
+    },
+    {
+      "title": "Owen Gaffney",
+      "role": "author"
+    },
+    {
+      "title": "Cornelia Ludwig",
+      "role": "author"
+    }
+  ],
+  "description": "The October 2014 IGBP/Stockholm Resilience Centre Great Acceleration workbook: 24 social and Earth-system indicators, with original regional splits, model estimates and projection points preserved.",
+  "licenses": [
+    {
+      "name": "No licence stated",
+      "path": "http://www.igbp.net/globalchange/greatacceleration.4.1b8ae20512db692f2a680001630.html",
+      "title": "No licence statement in the author workbook; prior DataHub CC-BY-4.0 claim not adopted"
+    }
+  ],
+  "resources": [
+    {
+      "name": "observations",
+      "path": "data/observations.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "indicator_id",
+            "type": "string",
+            "description": "Join to indicators"
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "world, oecd, brics or rest; 2010 membership held constant"
+          },
+          {
+            "name": "year",
+            "type": "number",
+            "description": "Source year; fractional years preserved"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Numeric source cell; unit supplied on each row"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Units; domesticated-land numeric fraction explicitly distinguished from source caption"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Source year asterisk, preliminary marker or projection beyond 2014"
+          }
+        ],
+        "primaryKey": [
+          "indicator_id",
+          "region",
+          "year"
+        ]
+      }
+    },
+    {
+      "name": "indicators",
+      "path": "data/indicators.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "indicator_id",
+            "type": "string",
+            "description": "indicator id"
+          },
+          {
+            "name": "domain",
+            "type": "string",
+            "description": "domain"
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "indicator"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "unit"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string",
+            "description": "source sheet"
+          },
+          {
+            "name": "source_caption",
+            "type": "string",
+            "description": "source caption"
+          }
+        ],
+        "primaryKey": [
+          "indicator_id"
+        ]
+      }
+    },
+    {
+      "name": "coverage",
+      "path": "data/coverage.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "indicator_id",
+            "type": "string",
+            "description": "Indicator key"
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Source region"
+          },
+          {
+            "name": "observations",
+            "type": "integer",
+            "description": "Nonmissing numeric cells"
+          },
+          {
+            "name": "first_year",
+            "type": "number",
+            "description": "Earliest source year"
+          },
+          {
+            "name": "last_year",
+            "type": "number",
+            "description": "Latest source year; may include model projections"
+          }
+        ],
+        "primaryKey": [
+          "indicator_id",
+          "region"
+        ]
+      }
+    }
+  ],
+  "status": "structured",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10"
+  },
+  "views": [
+    {
+      "name": "co2",
+      "title": "Atmospheric carbon dioxide, source compilation",
+      "resources": [
+        "observations"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "transform": [
+          {
+            "filter": "datum.indicator_id === 'co2' && datum.region === 'world'"
+          }
+        ],
+        "mark": {
+          "type": "line"
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "title": "Source year",
+            "scale": {
+              "zero": false
+            }
+          },
+          "y": {
+            "field": "value",
+            "type": "quantitative",
+            "title": "CO₂ (ppm)",
+            "scale": {
+              "zero": true
+            }
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "type": "quantitative"
+            },
+            {
+              "field": "value",
+              "type": "quantitative"
+            },
+            {
+              "field": "unit",
+              "type": "nominal"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "population",
+      "title": "World population, source compilation",
+      "resources": [
+        "observations"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "transform": [
+          {
+            "filter": "datum.indicator_id === 'population' && datum.region === 'world'"
+          }
+        ],
+        "mark": {
+          "type": "line"
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "title": "Source year",
+            "scale": {
+              "zero": false
+            }
+          },
+          "y": {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Population (billion)",
+            "scale": {
+              "zero": true
+            }
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "type": "quantitative"
+            },
+            {
+              "field": "value",
+              "type": "quantitative"
+            },
+            {
+              "field": "unit",
+              "type": "nominal"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
