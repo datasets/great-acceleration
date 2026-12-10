@@ -1,6 +1,6 @@
 {
   "name": "great-acceleration",
-  "title": "The Great Acceleration: Trajectory of the Anthropocene",
+  "title": "The Great Acceleration",
   "sources": [
     {
       "name": "Steffen et al. 2015",
@@ -176,59 +176,8 @@
   },
   "views": [
     {
-      "name": "co2",
-      "title": "Atmospheric carbon dioxide, source compilation",
-      "resources": [
-        "observations"
-      ],
-      "specType": "vega-lite",
-      "spec": {
-        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-        "transform": [
-          {
-            "filter": "datum.indicator_id === 'co2' && datum.region === 'world'"
-          }
-        ],
-        "mark": {
-          "type": "line"
-        },
-        "encoding": {
-          "x": {
-            "field": "year",
-            "type": "quantitative",
-            "title": "Source year",
-            "scale": {
-              "zero": false
-            }
-          },
-          "y": {
-            "field": "value",
-            "type": "quantitative",
-            "title": "CO₂ (ppm)",
-            "scale": {
-              "zero": true
-            }
-          },
-          "tooltip": [
-            {
-              "field": "year",
-              "type": "quantitative"
-            },
-            {
-              "field": "value",
-              "type": "quantitative"
-            },
-            {
-              "field": "unit",
-              "type": "nominal"
-            }
-          ]
-        }
-      }
-    },
-    {
       "name": "population",
-      "title": "World population, source compilation",
+      "title": "World population, 1750–2010",
       "resources": [
         "observations"
       ],
@@ -247,9 +196,12 @@
           "x": {
             "field": "year",
             "type": "quantitative",
-            "title": "Source year",
+            "title": null,
             "scale": {
               "zero": false
+            },
+            "axis": {
+              "format": "d"
             }
           },
           "y": {
@@ -274,7 +226,65 @@
               "type": "nominal"
             }
           ]
-        }
+        },
+        "width": "container",
+        "height": 340
+      }
+    },
+    {
+      "name": "co2",
+      "title": "Atmospheric CO₂, 1750–2013",
+      "resources": [
+        "observations"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "transform": [
+          {
+            "filter": "datum.indicator_id === 'co2' && datum.region === 'world'"
+          }
+        ],
+        "mark": {
+          "type": "line"
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "title": null,
+            "scale": {
+              "zero": false
+            },
+            "axis": {
+              "format": "d"
+            }
+          },
+          "y": {
+            "field": "value",
+            "type": "quantitative",
+            "title": "CO₂ (ppm)",
+            "scale": {
+              "zero": false
+            }
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "type": "quantitative"
+            },
+            {
+              "field": "value",
+              "type": "quantitative"
+            },
+            {
+              "field": "unit",
+              "type": "nominal"
+            }
+          ]
+        },
+        "width": "container",
+        "height": 340
       }
     }
   ]
